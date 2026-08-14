@@ -1,0 +1,15 @@
+{
+  "server_port": 8787,
+  "qwen_api_key": "YOUR_DASHSCOPE_API_KEY",
+  "qwen_models": [
+    "qwen-vl-max",
+    "qwen-vl-plus",
+    "qwen3.7-flash-2026-07-15"
+  ],
+  "qwen_prompt": "请详细描述这张图片的内容；如果图片里有文字、界面、文档或数据，请尽量提取并解读其含义。",
+  "qq_app_id": "YOUR_QQ_BOT_APPID",
+  "qq_client_secret": "YOUR_QQ_BOT_SECRET",
+  "qq_callback_verify_token": "YOUR_VERIFY_TOKEN",
+  "mac_forward_token": "YOUR_MAC_FORWARD_TOKEN",
+  "mac_prompt": "你是答题助手。用户发来的是题目截图（行测/英语等）。请直接给出答案和精简解析，不要寒暄，控制在 200 字内。"
+}

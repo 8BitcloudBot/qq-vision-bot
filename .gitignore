@@ -1,0 +1,10 @@
+# 敏感配置（含真实密钥，切勿提交）
+config.json
+qq_user_openid.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
